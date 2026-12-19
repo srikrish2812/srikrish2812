@@ -9,7 +9,7 @@
 
 
 
-## 🌐 Socials:
+<!-- ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/abhaynandiraju) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@abhay2001sri) [![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?logo=Twitter&logoColor=white)](https://twitter.com/capabhay) 
 
 # 💻 Tech Stack:
@@ -30,10 +30,10 @@
 <!--### 😂 Random Dev Meme-->
 <!--img src='https://randommeme-five.vercel.app/' style="height: 400px;"/-->
 
-## 😂 Here's some developer wisdom to brighten up your day
+<!-- ## 😂 Here's some developer wisdom to brighten up your day
 <!--[![Readme Quotes](https://dev-humor.vercel.app/api?type=horizontal&theme=dark)](https://github.com/piyushsuthar/github-readme-quotes)-->
 <!-- Markdown -->
-![Jokes Card](https://readme-jokes.vercel.app/api)
+<!-- ![Jokes Card](https://readme-jokes.vercel.app/api) --> 
 
 ---
 [![](https://visitcount.itsvg.in/api?id=srikrish2812&icon=5&color=8)](https://visitcount.itsvg.in)
